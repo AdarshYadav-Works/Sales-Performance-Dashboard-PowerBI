@@ -1,0 +1,29 @@
+SALES PERFORMANCE – BUSINESS INSIGHTS
+=====================================
+Project: Superstore Sales Performance Dashboard
+Tool: Microsoft Power BI
+Analysis period: 2014–2017
+Dataset: Sample Superstore
+Records analysed: 9,994
+
+1. SALES PERFORMANCE AND MONTHLY TRENDS
+The business generated approximately $2.30 million in total sales. Monthly sales fluctuate over the analysis period, suggesting potential seasonal demand patterns.
+Recommendation: Identify peak sales months and align inventory planning and promotional campaigns accordingly.
+
+2. REGIONAL SALES PERFORMANCE
+The West region recorded the highest sales, while the South region recorded the lowest sales.
+Recommendation: Investigate regional performance gaps and assess opportunities for growth in the South region.
+
+3. PRODUCT CATEGORY PERFORMANCE
+Technology contributed the largest share of total sales (36.40%), followed by Furniture (32.30%) and Office Supplies (31.30%).
+Recommendation: Maintain a balanced product portfolio while prioritising profitable Technology products.
+
+4. PROFITABILITY AND DISCOUNT IMPACT
+The business generated approximately $286,400 in profit, achieving an overall profit margin of 12.47%. Several higher discount levels were associated with negative total profit.
+Recommendation: Implement margin-based discount controls and evaluate promotional effectiveness.
+
+CONCLUSION
+The dashboard provides an interactive overview of monthly sales, regional performance, product category contribution and profitability. Management should prioritise sustainable, profitable growth through data-driven decisions.
+
+LIMITATION
+This analysis uses historical sales data. Potential seasonal patterns and discount relationships require further investigation; the dashboard does not establish causation. Figures are rounded as displayed in the dashboard.
